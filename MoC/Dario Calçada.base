@@ -1,0 +1,18 @@
+filters:
+  and:
+    - professor == "Dario Calçada"
+    - "!disciplina.isEmpty()"
+views:
+  - type: table
+    name: Tabela
+    groupBy:
+      property: disciplina
+      direction: ASC
+    order:
+      - file.name
+      - criação
+    sort:
+      - property: criação
+        direction: DESC
+    columnSize:
+      file.name: 329

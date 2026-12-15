@@ -1,0 +1,17 @@
+filters:
+  and:
+    - professor == "Eyder Rios"
+    - "!disciplina.isEmpty()"
+    - categoria == "aula"
+views:
+  - type: table
+    name: Tabela
+    groupBy:
+      property: disciplina
+      direction: ASC
+    order:
+      - file.name
+      - criação
+    sort:
+      - property: criação
+        direction: DESC
