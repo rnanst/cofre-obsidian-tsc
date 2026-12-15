@@ -1,46 +1,21 @@
----
-tags:
-  - home
-  - computação
-banner: "https://portalcostanorte.com/wp-content/uploads/2022/01/909f0ab9-dd4f-4818-addd-90254f1aa4e1.jpg"
-banner_icon:
-criação: 2025-07-10
-obsidianUIMode: preview
-descrição: Notas da faculdade
----
-`$= dv.pages("#computação").length` notas
-***
+# Cofre TSC
 
-- [[Estrutura Curricular]]
+Este repositório é um cofre do [Obsidian](https://obsidian.md). É recomendável que você o abra nesse programa. No entanto, você pode usá-lo em outros programas, como [Zettlr](https://www.zettlr.com), [Foam](https://foambubble.github.io) e [LogSeq](https://logseq.com).
 
-## Disciplinas
-### 1º Período
+## Como usar
 
-- [[Algoritmos e Programação Estruturada]]
-- [[Engenharia de Software]]
-- [[Interface e experiência de usuário]]
-- [[Introdução à Computação]]
-- [[Mercado e Carreira]]
+Clone este repositório:
 
-### 2º Período
+```sh
+git clone https://github.com/rnanst/cofre-obsidian-tsc.git
+```
 
-- [[Bancos de Dados (disciplina)|Bancos de Dados]]
-- [[Estruturas de dados]]
-- [[Sistemas Operacionais]]
-- [[Empreendedorismo e Inovação]]
+No Obsidian, use a função "Abrir uma pasta com cofre" e seleciona a pasta em que o repositório foi salvo.
 
-### 3º Período
+## Contribuição
 
-- [[Arquitetura e Organização de Computadores]]
-- [[Gestão em Tecnologia da Informação]]
-- [[Gestão de Projetos de Software]]
-- [[Fundamentos de Redes]]
-- [[Programação Web Front]]
+Não são permitidas contribuições de terceiros. O repositório é somente leitura.
 
-## Professores
+## Licença
 
-- [[Átila Lopes]]
-- [[Dario Calçada]]
-- [[Eyder Rios]]
-- [[Francisco Rocha]]
-- [[Rodrigo Baluz]]
+Este repositório está disponível sob a licença [CC BY 4.0](LICENSE.md).
